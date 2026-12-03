@@ -180,3 +180,4 @@ p{margin:0 0 1em}
 }
 :root[data-theme=dark] .approach img{mix-blend-mode:normal}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .approach img{mix-blend-mode:normal}}
+.hero-logo{width:clamp(110px,13vw,170px);height:auto;margin:0 0 clamp(18px,2.5vw,28px);filter:drop-shadow(0 6px 14px rgba(24,56,81,.18))}
