@@ -1,0 +1,74 @@
+{
+  "brand": "Premonitus",
+  "logo": "/media/premonitus-emblem.png",
+  "tagline": "What happens next is rarely a surprise.",
+  "short_bio": "Processes follow their own logic. When you understand them and know the situation, you can predict how things will develop, and above all where they will go wrong. Failures announce themselves with warning signs, and systems take time to degrade.",
+  "name": "Oleksiy Feshchenko",
+  "role": "Independent consultant on AML/CFT and virtual assets",
+  "location": "Based in Vienna, working internationally",
+  "photo": "/media/oleksiy-feshchenko.jpg",
+  "photo_alt": "Portrait of Oleksiy Feshchenko",
+  "approach_title": "Seeing what comes next",
+  "approach_text": "Premonitus is about prediction. Every system, whether an institution, a market or a control framework, runs on processes. If you understand those processes and know the current situation, you can anticipate how it will develop.\n\nThe most valuable predictions are about what may and will go wrong. Problems rarely come out of nowhere: they are preceded by warning signs, and degradation takes time. That time is the window in which you can still act.\n\nMy field is financial integrity. Money laundering schemes, sanctions evasion and the misuse of virtual assets are typical examples: they develop step by step, and the signs are visible long before the damage is done.\n\nI help clients to:\n\n- understand the processes behind their systems, risks and markets\n- anticipate how a situation is likely to develop\n- recognise early warning signs and act while there is still time",
+  "approach_image": "",
+  "approach_image_alt": "",
+  "about": "Oleksiy Feshchenko is an independent consultant on AML/CFT and virtual assets, a researcher on AI safety at Mykolas Romeris University (Lithuania), and a member of the Scientific Council of UMDS – Ukrainian Modern Digital Science.\n\nFrom 2013 to 2024 he worked in the UN Global Programmes on Cybercrime and Money Laundering at the United Nations Office on Drugs and Crime (UNODC, headquartered in Vienna) as an Advisor on cybercrime, online drugs and cryptocurrencies, and on anti-money laundering and counter-terrorism financing. From 2016 he led the UNODC project on cryptocurrency training.\n\nBefore joining the UN, Oleksiy was First Deputy Head of the Financial Intelligence Unit of Ukraine, worked with the Council of Europe and the Basel Institute on Governance, and served as a short-term expert for the IMF, the World Bank, the OSCE and the European Commission.\n\nHis recent work includes technical assistance on virtual assets in projects of the UN, the UK, the EU and the Council of Europe, and consultancies to several governments. He currently runs the World Economic Forum project on interoperability of blockchain investigation software, and investigates virtual assets as an expert for a US Federal Receiver.\n\nHe has recently conducted research on the misuse of virtual assets for sanctions evasion and for paying for acts of sabotage. In 2025 UNODC published the Guide on Investigation of Corruption with Virtual Assets, co-authored by Oleksiy.\n\nOleksiy holds a PhD in Mathematics from Taras Shevchenko National University of Kyiv. He has been an adjunct professor at Case Western Reserve University (Cleveland, USA) and a guest lecturer at Aalborg University (Denmark).",
+  "cv_file": "",
+  "cv_label": "Download full CV (PDF)",
+  "activities": [
+    {
+      "title": "Strategic analysis: what to do",
+      "question": "You have a problem and need a solution.",
+      "scope": "- Clarifying the problem and your real needs\n- Analysing the current situation, environment and risks\n- Developing possible solutions and assessing them\n- Supporting the decision",
+      "experience": "More than 20 years of work with governments of many countries, on behalf of the UN, the Council of Europe and the IMF and under direct government contracts, on fighting crime and regulating virtual assets.",
+      "example": "A country had no legislation on virtual assets but had to adopt it within three years to meet international standards.\n\nOn closer analysis, the real need was a national system for regulating virtual assets that would keep the country competitive with neighbouring jurisdictions. We identified the priority sectors of the economy that needed virtual asset support or specific services, critically assessed the country's capacity, and decided which services to develop and which not to encourage. We defined the overall acceptable level of risk, balancing innovation against reputation, and the main risks to be managed.\n\nGovernment officials were trained on virtual assets and, with my support, formed their own view of the key parameters (profit, security, compliance) and the main design features of the system. The results were presented at a two-day seminar for the country's leadership: the prime minister, the governor, the speaker of parliament and key members of government and parliament.\n\nThe decision was taken. The country is now developing its legislation and regulation step by step and allocating resources for the new functions."
+    },
+    {
+      "title": "Strategic analysis: what not to do",
+      "question": "You have a plan and need to know where it leads.",
+      "scope": "- Clarifying the problem and your needs, and understanding the existing plan\n- Analysing the current situation, environment and risks\n- Analysing the risks and vulnerabilities of the plan\n- Developing likely failure scenarios and measures to avoid them",
+      "experience": "The same 20 years of work with governments of many countries.",
+      "example": "A central bank planned to launch a national digital currency. The political decision had been taken, the launch was two months away and could not be postponed. The bank asked whether the plan met anti-money laundering standards.\n\nThe real issue was that the bank was launching without prior experience and could have risks it had not accounted for. I analysed the national financial system and the proposed design of the digital currency: technology, practical use and regulatory framework. The conclusion: technically the project was viable, but launching it with these parameters carried a significant risk of losing control over the exchange rate of the national currency. Possible scenarios of exchange-rate manipulation and their cost were calculated, and safe and critical issuance parameters defined.\n\nThe risks and vulnerabilities were confirmed with middle management, and the central bank's managers were trained on digital currencies. The findings and likely consequences were then discussed with the deputy governor responsible for the project.\n\nThe result: the issuance parameters were changed, the digital currency was launched on the planned date, and it still operates without problems."
+    },
+    {
+      "title": "Operational analysis: protection",
+      "question": "Is my system vulnerable? How much? Which gaps have to be closed?",
+      "scope": "- Analysing the system design: technology, internal processes, external operations, environment\n- Identifying vulnerabilities and assessing possible attacks, their cost and consequences\n- Proposals for closing the vulnerabilities",
+      "experience": "More than 30 years of financial investigations, including financial disruption, and of designing and analysing complex IT and analytical systems.",
+      "example": "**IT system of a government agency.** An agency processing large volumes of confidential information was designing a new EU-funded IT system, and the donor asked for a review of the design. The review found critical vulnerabilities that could lead to data leaks, and bottlenecks that would seriously slow the system down. After discussing the findings, the client extended the design phase to rework the system.\n\n**Seized virtual assets.** A law enforcement agency asked for an analysis of its system for seizing criminal virtual assets and managing seized assets. The analysis covered what could be changed (technology and, to some extent, business processes) and what was hard to change (the criminal procedure code). It found technological vulnerabilities in how access keys were generated, a process vulnerability (one person could have full access to an asset), and legal limits: an urgent sale of a depreciating asset was only possible through the district administration, under a code written 60 years ago for selling a wagon of tomatoes, not cryptocurrency. The agency changed its procedures and reported the legislative gaps to the government with proposed amendments."
+    },
+    {
+      "title": "Operational analysis: counteraction",
+      "question": "What vulnerabilities does the opponent's system have, and how can they be used?",
+      "scope": "- Analysing the available information on the system: technology, internal processes, external operations, environment. As the data is incomplete and of varying reliability, this includes formulating assumptions and assessing their likelihood\n- Identifying possible vulnerabilities and developing courses of action\n- Proposals for action, with a forecast of their consequences",
+      "experience": "More than 30 years of financial investigations, including financial disruption.",
+      "example": "A financial institution in a foreign country used virtual assets and other instruments to evade sanctions. The legal and operational vulnerabilities of its system were identified, and an action plan was designed."
+    },
+    {
+      "title": "Training: short courses for professionals",
+      "question": "Training, course design, train-the-trainers, and building your own training machine.",
+      "scope": "- Defining the learning goals: which skills participants should gain and which ideas they should understand\n- Designing the course together with subject-matter experts\n- Delivering the training\n- Training the trainers\n- Developing e-learning and supporting a learning management system",
+      "experience": "More than 10 years leading large UN training projects using Adult Learning Methodology. At peak, up to 40 trainings a year delivered personally. Several train-the-trainers projects for 3 to 8 countries at once.",
+      "example": "A national agency needed to train staff in 20 regional departments quickly in specific investigation techniques. I ran a two-week course for national trainers and helped them develop their own training course.\n\nWithin a year, the agency reported that it had trained more than 1,000 officers on its own. The course worked: participants still send news of their successful investigations from time to time."
+    },
+    {
+      "title": "Artificial intelligence",
+      "question": "All of the services above can be applied to AI: strategic analysis, operational analysis and training.",
+      "scope": "",
+      "experience": "- **Strategic understanding:** research on AI risks and on building safe AI for the European Commission (Mykolas Romeris University project, Vilnius)\n- **Operational experience:** building AI systems for financial intelligence units (document analysis), and conducting investigations with my own AI tools\n- **Risk analysis and closing vulnerabilities:** in systems that process and analyse incoming documents, including countering AI manipulation and prompt injection",
+      "example": ""
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/feshchenko",
+      "note": "Professional profile and updates"
+    }
+  ],
+  "contact_intro": "For consultancy, training or expert work, write to me directly. I usually reply within two working days.",
+  "email": "of@oleksiy.eu",
+  "phone": "",
+  "linkedin": "https://www.linkedin.com/in/feshchenko",
+  "services_intro": "I work as an external advisor. Each service starts with clarifying what you really need, and ends with a decision you can act on."
+}

@@ -1,0 +1,128 @@
+# Pages CMS configuration: https://pagescms.org/docs/
+# Lets you edit the website content in a browser at https://app.pagescms.org
+
+media:
+  input: media
+  output: /media
+
+content:
+  - name: profile
+    label: Profile and homepage
+    type: file
+    path: content/site.json
+    fields:
+      - { name: brand, label: Brand name, type: string }
+      - { name: logo, label: Logo emblem (round, transparent PNG), type: image }
+      - { name: tagline, label: Headline (top of page), type: string }
+      - { name: name, label: Your name, type: string, required: true }
+      - { name: role, label: Role / title, type: string }
+      - { name: location, label: Location line, type: string }
+      - name: short_bio
+        label: Intro text (under the headline)
+        description: "Blank line = new paragraph. **bold**, [link text](https://...)"
+        type: text
+      - { name: photo, label: Portrait photo, type: image, description: "Square or landscape photo, at least 800 px wide" }
+      - { name: photo_alt, label: Photo description (for screen readers), type: string }
+      - { name: approach_title, label: Approach heading, type: string }
+      - name: approach_text
+        label: Approach text
+        description: "Blank line = new paragraph. Lines starting with '- ' become a bullet list."
+        type: text
+      - { name: approach_image, label: Approach illustration, type: image }
+      - { name: approach_image_alt, label: Illustration description, type: string }
+      - name: about
+        label: About (longer text)
+        description: "Blank line = new paragraph. Lines starting with '- ' become a bullet list. **bold**, [link text](https://...)"
+        type: text
+      - { name: cv_file, label: CV file (PDF), type: file, description: "Upload your CV PDF. Leave empty to hide the download link." }
+      - { name: cv_label, label: CV link text, type: string }
+      - { name: services_intro, label: Services intro, type: text }
+      - name: activities
+        label: Services
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: question, label: Question it answers, type: string }
+          - { name: scope, label: What it includes (one '- ' line per item), type: text }
+          - { name: experience, label: Experience, type: text }
+          - { name: example, label: Example (shown when opened), type: text }
+      - name: links
+        label: Links
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Link text, type: string }
+          - { name: url, label: Web address, type: string }
+          - { name: note, label: Short note, type: string }
+      - { name: contact_intro, label: Contact section text, type: text }
+      - { name: email, label: Email, type: string }
+      - { name: phone, label: Phone, type: string }
+      - { name: linkedin, label: LinkedIn profile URL, type: string }
+
+  - name: news
+    label: News
+    type: file
+    path: content/news.json
+    fields:
+      - name: items
+        label: News items (shown newest first)
+        type: object
+        list: true
+        fields:
+          - { name: date, label: Date, type: date }
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: image, label: Photo (optional), type: image }
+          - { name: link, label: Link (optional), type: string }
+          - { name: link_label, label: Link text, type: string }
+
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    fields:
+      - { name: intro, label: Intro text, type: text }
+      - name: highlights
+        label: Major projects (shown in this order)
+        type: object
+        list: true
+        fields:
+          - { name: years, label: Years, type: string }
+          - { name: country, label: Country / region, type: string }
+          - { name: client, label: Client / organisation, type: string }
+          - { name: text, label: What was achieved, type: text }
+      - name: assignments
+        label: Expert assignments (newest first; first 8 shown, rest behind a button)
+        type: object
+        list: true
+        fields:
+          - { name: year, label: Year, type: string }
+          - { name: country, label: Country / region, type: string }
+          - { name: client, label: Client, type: string }
+          - { name: task, label: Assignment, type: string }
+
+  - name: legal
+    label: Impressum and privacy details
+    type: file
+    path: content/legal.json
+    fields:
+      - { name: company_name, label: Name / Firmenwortlaut, type: string }
+      - { name: owner_name, label: Inhaber (only if different from the name above), type: string }
+      - { name: legal_form, label: Rechtsform, type: string }
+      - { name: business_purpose, label: Unternehmensgegenstand, type: string }
+      - { name: uid, label: UID-Nummer, type: string }
+      - { name: fn_number, label: Firmenbuchnummer (only if registered), type: string }
+      - { name: fn_court, label: Firmenbuchgericht (only if registered), type: string }
+      - { name: seat, label: Firmensitz, type: string }
+      - { name: address, label: Full business address, type: text }
+      - { name: email, label: Email, type: string }
+      - { name: phone, label: Phone, type: string }
+      - { name: chamber, label: Kammer / WKO membership, type: string }
+      - { name: trade, label: Gewerbe (trade licence), type: string }
+      - { name: authority, label: Gewerbebehörde, type: string }
+      - { name: professional_title, label: Berufsbezeichnung, type: string }
+      - { name: awarding_state, label: Verleihungsstaat, type: string }
+      - { name: regulations, label: Applicable regulations, type: string }
+      - { name: email_provider, label: Email provider (for privacy policy), type: string }
+      - { name: privacy_updated, label: Privacy policy last updated, type: date }
